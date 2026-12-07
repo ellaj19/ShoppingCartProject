@@ -1,0 +1,224 @@
+body {
+    background-color: rgb(241, 231, 209);
+    
+}
+
+
+
+ html,body,*{
+    font-size: 10px;
+    /* box-sizing: border-box; */
+    margin: 0;
+    padding: 0;
+    font-family: "Libertinus Mono", monospace;
+ }
+
+
+
+
+ .hero {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background-image: linear-gradient(rgba(83, 74, 57, 0.5), rgba(83, 74, 57, .5)),
+      url("start.jpg");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      height: 100vh;
+      color: white; 
+   }
+
+   .hero-content {
+      width: 85rem;
+      padding: 2rem;
+      /* margin: 3rem auto; */
+   }
+ 
+
+   .hero h1 {
+      font-size: 15rem;
+      margin-bottom: 2rem;
+      /* margin-top: 2rem; */
+      text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+   }
+
+   .hero p {
+      font-size: 15;
+      margin-bottom: 2rem;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+   }
+
+   .btn {
+      justify-self: center;
+/*       padding: 1.4rem 3.2rem; */
+      font-size: 2rem;
+      text-decoration: none;
+      border-radius: 5rem;
+      padding: 2rem;
+      color: white;
+      background-color: rgb(138, 124, 109);
+   }
+
+   .checkout {
+      justify-self: center;
+      justify-content: center;
+      display: flex;
+      height: 6rem;
+   }
+
+
+ div{
+    height: 55rem;
+    width: 30rem;
+    margin: 2.5rem 1rem;
+    /* margin is space between elements */
+    /* background-color: antiquewhite; */
+    /* padding is space inside of element */
+    padding: 1rem;
+ }
+
+ .stuff {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 100vh;
+      color: brown; 
+   }
+
+   .stuff-content {
+      width: 85rem;
+      padding: 2rem;
+      /* margin: 3rem auto; */
+   }
+ 
+
+   .stuff h2 {
+      font-size: 10rem;
+      margin-bottom: 2rem;
+      /* margin-top: 2rem; */
+      text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+   }
+
+   .stuff li {
+      font-size: 25;
+      margin-bottom: 2rem;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+   }
+
+ 
+ .box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;  
+    background-color: rgb(63, 55, 42);
+    color: white;
+    width: 30rem;
+    height: 55rem;
+    border-radius: 0.8rem;
+    margin: 2.5rem 5rem;
+    align-items: center;
+ }
+
+ .box-title {
+    font-size: 1.8rem;
+    font-weight: 500;
+    text-align: center;
+ }
+
+ .box-img {
+   width: 100%;
+   height: 50%;
+   object-fit: cover;
+   border-radius: 0.8rem;
+
+ }
+
+ .box-price {
+   margin: 0;
+ }
+
+ .box-btn {
+   height: 4rem;
+   padding: 0 1.6rem;
+   background-color: turquoise;
+   color: rgb(119, 87, 58);
+   border: 1px solid rgb(99, 78, 68);
+   border-radius: 0.4rem;
+   font-size: 1.4rem;
+   font-weight: 600px;
+   cursor: pointer;
+   transition: all 0.3s;
+ }
+
+ .btn-hover {
+   background-color: paleturquoise;
+ }
+
+ .container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+ }
+
+ .cart {
+   display: flex;
+   flex-direction: column;
+   background-color: rgb(136, 109, 87);
+   width: 85%;
+   height: auto;
+   justify-self: center;
+   border-radius: 2rem;
+   padding: 1.5rem;
+ }
+
+ .cart-title {
+   font-size: 3.8rem;
+   font-weight: 500;
+   text-align: center;
+ }
+ /* ids are most specific, then class, then element */
+ /* #test {
+    background-color: papayawhip;
+ } */
+
+ .cart-items {
+   width: 85%;
+   height: 1.5rem;
+   font-size: 1.5rem;
+   display: flex;
+   flex-direction: column;
+   margin: 0rem;
+   border: 0rem;
+   padding: 0.25rem;
+ }
+
+ #total {
+   width: 85%;
+   height: 3rem;
+   background-color: rgb(117, 89, 70);
+   border-radius: 2rem;
+   font-size: 2.5rem;
+   font-weight: 500;
+   justify-self: center;
+   display: flex;
+   flex-direction: row;
+   padding: 1.5rem;
+ }
+
+ #total-price {
+   font-size: 2.5rem;
+   font-weight: 500;
+ }
+
+ #codes {
+   font-size: 1.5rem;
+   padding: 1rem;
+ }
+
+
+
+
